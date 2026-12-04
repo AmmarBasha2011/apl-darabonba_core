@@ -1,0 +1,20 @@
+{
+  "name": "darabonba_core",
+  "package": "darabonba-core",
+  "version": "1.0.0",
+  "title": "مكتبة darabonba_core — مكتبة darabonba للغة APL للغة APL",
+  "description": "مكتبة darabonba للغة APL. كلمات عربية للغة APL تلف حزمة darabonba.",
+  "entry": "darabonba_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "darabonba-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "darabonba_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-darabonba_core"
+}
